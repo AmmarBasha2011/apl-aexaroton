@@ -1,0 +1,20 @@
+{
+  "name": "aexaroton",
+  "package": "aexaroton",
+  "version": "1.0.0",
+  "title": "مكتبة aexaroton للغة APL",
+  "description": "مكتبة aexaroton للغة APL. كلمات عربية للغة APL تلف حزمة aexaroton.",
+  "entry": "aexaroton_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "aexaroton"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "aexaroton"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-aexaroton"
+}
